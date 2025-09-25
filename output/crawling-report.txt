@@ -1,0 +1,58 @@
+=== PROFESIA.SK CRAWLING SUMMARY REPORT ===
+Generated: 2025-09-25T11:04:37.911Z
+Duration: 165 seconds
+
+OVERALL STATISTICS:
+Total jobs scraped: 33
+Total requests made: 43
+Successful requests: 43
+Failed requests: 0
+Success rate: 100.0%
+Duplicate jobs found: 0
+Invalid jobs skipped: 9
+
+EMPLOYMENT TYPE DISTRIBUTION:
+plný úväzok: 28 jobs (84.8%)
+živnosť: 1 jobs (3.0%)
+Miesto práce Sereď Druh pracovného pomeru skrátený úväzok Termín nástupu Ihneď Mzdové podmienky (brutto) 4,8 EUR/hod.: 1 jobs (3.0%)
+
+SENIORITY DISTRIBUTION:
+Pozícia je vhodná pre absolventa: 6 jobs (18.2%)
+Anglický jazyk - Mierne pokročilý (B1) alebo Nemecký jazyk - Mierne pokročilý (B1): 2 jobs (6.1%)
+Anglický jazyk - Stredne pokročilý (B2): 2 jobs (6.1%)
+Anglický jazyk - Stredne pokročilý (B2) a Slovenský jazyk - Expert (C2): 1 jobs (3.0%)
+Slovenský jazyk - Mierne pokročilý (B1): 1 jobs (3.0%)
+Nemecký jazyk - Mierne pokročilý (B1): 1 jobs (3.0%)
+Microsoft Word - Mierne pokročilýMicrosoft Excel - Mierne pokročilýMicrosoft Outlook - Mierne pokročilý: 1 jobs (3.0%)
+Slovenský jazyk - Pokročilý (C1) a Anglický jazyk - Mierne pokročilý (B1): 1 jobs (3.0%)
+Úvodná stránkaHľadanie práceOperátor CNC sústruh - po zaučení hrubý plat od 1400€ vhodné aj pre absolventov! Ponúkame aj náborový príspevok.: 1 jobs (3.0%)
+Frontend: Strong expertise in React, React Router (RemixJS), TypeScript, and Tailwind CSS: 1 jobs (3.0%)
+Skúsenosti s obchodom, z obchodných jednaní, z poľnohospodárstva sú vítané: 1 jobs (3.0%)
+Skúsenosti s Xamarin frameworkom: 1 jobs (3.0%)
+Anglický jazyk - Stredne pokročilý (B2) a Slovenský jazyk - Pokročilý (C1): 1 jobs (3.0%)
+Skúsenosti s opravami strojov a liniek: 1 jobs (3.0%)
+Slovenský jazyk - Expert (C2) a Anglický jazyk - Mierne pokročilý (B1): 1 jobs (3.0%)
+
+SALARY STATISTICS:
+Jobs with salary info: 14 (42.4%)
+Average salary range: 1132 - 1021 EUR
+Currency distribution: EUR: 14
+
+TOP TAGS:
+1 737,5 EUR/mesiac: 6 jobs (18.2%)
+Ponuka onedlho končí!: 3 jobs (9.1%)
+1 257,5 EUR/mesiac: 2 jobs (6.1%)
+Reagujte bez životopisu: 1 jobs (3.0%)
+1 591,5 EUR/mesiac: 1 jobs (3.0%)
+1 121 EUR/mesiac: 1 jobs (3.0%)
+1 160 EUR/mesiac: 1 jobs (3.0%)
+1 333,5 EUR/mesiac: 1 jobs (3.0%)
+1 233,5 EUR/mesiac: 1 jobs (3.0%)
+1 300 - 1 500 EUR/mesiac: 1 jobs (3.0%)
+
+OUTPUT FILES:
+- Apify Dataset (cloud storage): 33 jobs stored
+- ./output/jobs.json (33 jobs)
+- ./output/jobs.csv (33 jobs)
+
+CRAWLING COMPLETED SUCCESSFULLY!
